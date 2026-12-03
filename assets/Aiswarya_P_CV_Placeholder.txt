@@ -1,0 +1,20 @@
+CV PLACEHOLDER FOR AISWARYA P
+================================
+
+To enable direct PDF resume downloads on your portfolio:
+1. Place your actual PDF resume inside this `assets/` folder as:
+   assets/Aiswarya_P_CV.pdf
+2. In `index.html`, update the Download CV anchor href from:
+   href="assets/Aiswarya_P_CV_Placeholder.txt"
+   to:
+   href="assets/Aiswarya_P_CV.pdf"
+   and update the `download` attribute to `Aiswarya_P_CV.pdf`.
+
+Verified CV Details Currently Reflected on the Portfolio:
+- Name: Aiswarya P
+- Location: Kannur, Kerala, 670672, India
+- Phone: 7994015896
+- Email: aiswarya2425@gmail.com
+- Education: MCA (CUSAT - College of Engineering Thalassery, 2024–2026), B.Sc Computer Science (Pondicherry University - MGASC Mahe, 2021–2024)
+- Internship: Full Stack Development – Python Intern at Akira Software Solutions Pvt. Ltd. (4 Months)
+- Training: DevOps Engineering with AI – Zoople Technologies, Kochi (Currently Pursuing)

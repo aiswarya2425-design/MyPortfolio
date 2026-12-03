@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Aiswarya P — MCA Graduate and Aspiring DevOps Engineer pursuing DevOps Engineering with AI training at Zoople Technologies, Kerala, India." />
+  <meta name="theme-color" content="#070b14" />
+  <title>Aiswarya P | Aspiring DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Animated Canvas Particles & Atmospheric Gradients -->
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+  <div class="bg-atmosphere" aria-hidden="true">
+    <div class="orb orb-cyan"></div>
+    <div class="orb orb-indigo"></div>
+    <div class="orb orb-emerald"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand" aria-label="Aiswarya P Home">
+        <span class="brand-mark" aria-hidden="true">&lt;AP/&gt;</span>
+        <span class="brand-text">Aiswarya P</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#devops-tools" class="nav-link">DevOps</a></li>
+        <li><a href="#aws-cloud" class="nav-link">AWS &amp; Cloud</a></li>
+        <li><a href="#learning" class="nav-link">Learning</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Currently Training: DevOps Engineering with AI — Zoople Technologies, Kerala</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Aiswarya P</span>
+          </h1>
+          <p class="hero-subtitle">
+            Aspiring DevOps Engineer &bull; MCA Graduate &bull; Python Full-Stack Foundation
+          </p>
+          <p class="hero-description">
+            MCA graduate from Cochin University of Science and Technology with hands-on exposure to
+            Python full-stack development. Currently building practical foundations in Linux, Git,
+            Docker, Nginx, AWS Cloud (EC2, EBS, VPC), and AI-assisted DevOps automation at Zoople
+            Technologies, Kochi, Kerala, India.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a
+              href="assets/Aiswarya_P_CV_Placeholder.txt"
+              download="Aiswarya_P_CV_Placeholder.txt"
+              class="btn btn-secondary js-cv-download"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download CV (Placeholder)</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Kannur, Kerala, India
+            </span>
+            <span class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+              MCA (2024 – 2026)
+            </span>
+          </div>
+        </div>
+
+        <!-- Animated Terminal / DevOps Console Card -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">aiswarya@cloud-lab: ~/devops-journey</span>
+            </div>
+            <div class="terminal-body">
+              <div class="term-line">
+                <span class="prompt">$</span> <span class="cmd">whoami --profile</span>
+              </div>
+              <div class="term-output">
+                name: <span class="val-cyan">Aiswarya P</span><br />
+                role: <span class="val-emerald">Aspiring DevOps Engineer</span><br />
+                location: <span class="val-light">Kerala, India</span>
+              </div>
+
+              <div class="term-line">
+                <span class="prompt">$</span> <span class="cmd">cat learning-stack.yml</span>
+              </div>
+              <div class="term-output">
+                foundation: <span class="val-light">[HTML5, CSS3, JS, Python, Django, SQL]</span><br />
+                training_now: <span class="val-cyan">[Linux, Git, GitHub, Docker, Nginx]</span><br />
+                cloud_focus: <span class="val-emerald">[AWS, EC2, EBS, VPC]</span><br />
+                institute: <span class="val-light">"Zoople Technologies, Kochi"</span>
+              </div>
+
+              <div class="term-line">
+                <span class="prompt">$</span> <span id="typed-command" class="cmd"></span><span class="cursor" aria-hidden="true">_</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating DevOps Pipeline Badges -->
+          <div class="floating-nodes" aria-hidden="true">
+            <span class="float-badge b1">Linux &amp; Shell</span>
+            <span class="float-badge b2">AWS EC2 / VPC</span>
+            <span class="float-badge b3">Docker &amp; Nginx</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            Transitioning from Python full-stack development into cloud infrastructure, automation, and DevOps engineering.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <div class="about-profile-row">
+              <img
+                src="assets/profile-monogram.svg"
+                alt="Aiswarya P geometric monogram"
+                class="profile-monogram"
+                width="96"
+                height="96"
+              />
+              <div>
+                <h3>Aiswarya P</h3>
+                <p class="text-muted">MCA Graduate &bull; DevOps Engineering with AI Trainee</p>
+                <div class="badge-row">
+                  <span class="mini-badge">English</span>
+                  <span class="mini-badge">Malayalam</span>
+                  <span class="mini-badge">Entry-Level Ready</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="about-text">
+              I am an MCA graduate (Cochin University of Science and Technology) with foundational knowledge
+              in Python, JavaScript, HTML5, CSS3, Django, SQL, and MySQL. After completing a four-month
+              Python Full Stack Development internship, I am now pursuing specialized training in
+              <strong>DevOps Engineering with AI</strong> at <strong>Zoople Technologies, Kochi</strong> to build
+              practical capability in cloud computing, Linux administration, containerization, and deployment automation.
+            </p>
+            <p class="about-text">
+              I value clarity, continuous learning, and reliable engineering practices. My goal is to join an
+              entry-level DevOps or Cloud Support team where I can apply my programming background while growing
+              hands-on expertise across AWS infrastructure and modern deployment pipelines.
+            </p>
+
+            <div class="soft-skills">
+              <span class="soft-skill-pill">Communication</span>
+              <span class="soft-skill-pill">Teamwork &amp; Collaboration</span>
+              <span class="soft-skill-pill">Problem-Solving</span>
+              <span class="soft-skill-pill">Time Management</span>
+              <span class="soft-skill-pill">Adaptability</span>
+              <span class="soft-skill-pill">Quick Learning</span>
+            </div>
+          </div>
+
+          <!-- Verified Internship Experience Card -->
+          <div class="experience-card glass-card reveal" data-delay="100">
+            <div class="card-kicker">Verified Internship Experience</div>
+            <h3>Full Stack Development – Python Intern</h3>
+            <p class="org-name">
+              Akira Software Solutions Pvt. Ltd.
+              <span class="org-sub">(in association with Akira Knowledge Hub Pvt. Ltd., Trivandrum)</span>
+            </p>
+            <div class="duration-chip">Duration: 4 Months</div>
+            <ul class="detail-list">
+              <li>Completed a four-month internship focused on full stack web application development using Python.</li>
+              <li>Gained practical exposure to end-to-end full stack workflows, complementing academic coursework and web projects.</li>
+              <li>Built a strong developer foundation in backend logic, relational databases, and responsive front-end interfaces before stepping into DevOps.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Transparent skill levels separating established web &amp; programming foundations from technologies I am actively learning.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Controls -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by proficiency stage">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button type="button" class="filter-btn" data-filter="foundational" role="tab" aria-selected="false">Foundational Knowledge</button>
+          <button type="button" class="filter-btn" data-filter="learning" role="tab" aria-selected="false">Currently Learning</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Foundational Skills (from CV & internship/projects) -->
+          <article class="skill-card glass-card reveal" data-category="foundational">
+            <div class="skill-top">
+              <span class="skill-name">HTML5</span>
+              <span class="level-badge level-working">Foundational</span>
+            </div>
+            <p class="skill-desc">Semantic markup and accessible structure used across academic and recruitment projects.</p>
+            <div class="progress-track" aria-label="HTML5 skill indicator">
+              <div class="progress-fill" data-width="80"></div>
+            </div>
+            <div class="skill-meta"><span>Web Development</span><span>80%</span></div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="foundational">
+            <div class="skill-top">
+              <span class="skill-name">CSS3</span>
+              <span class="level-badge level-working">Foundational</span>
+            </div>
+            <p class="skill-desc">Responsive layouts, Flexbox, Grid, and modern styling for web interfaces.</p>
+            <div class="progress-track" aria-label="CSS3 skill indicator">
+              <div class="progress-fill" data-width="75"></div>
+            </div>
+            <div class="skill-meta"><span>Web Development</span><span>75%</span></div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="foundational">
+            <div class="skill-top">
+              <span class="skill-name">JavaScript</span>
+              <span class="level-badge level-working">Foundational</span>
+            </div>
+            <p class="skill-desc">DOM manipulation, client-side interactivity, and form validation in web applications.</p>
+            <div class="progress-track" aria-label="JavaScript skill indicator">
+              <div class="progress-fill" data-width="70"></div>
+            </div>
+            <div class="skill-meta"><span>Programming</span><span>70%</span></div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="foundational">
+            <div class="skill-top">
+              <span class="skill-name">Python</span>
+              <span class="level-badge level-working">Foundational</span>
+            </div>
+            <p class="skill-desc">Core programming, Django web backend development, and scripting foundation.</p>
+            <div class="progress-track" aria-label="Python skill indicator">
+              <div class="progress-fill" data-width="75"></div>
+            </div>
+            <div class="skill-meta"><span>Programming &amp; Automation</span><span>75%</span></div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="foundational">
+            <div class="skill-top">
+              <span class="skill-name">Django &amp; SQL / MySQL</span>
+              <span class="level-badge level-working">Foundational</span>
+            </div>
+            <p class="skill-desc">Database modeling, CRUD workflows, authentication, and MVC/MVT application structure.</p>
+            <div class="progress-track" aria-label="Django and SQL skill indicator">
+              <div class="progress-fill" data-width="70"></div>
+            </div>
+            <div class="skill-meta"><span>Backend &amp; Database</span><span>70%</span></div>
+          </article>
+
+          <!-- Currently Learning Skills (Explicitly Marked as Learning Level) -->
+          <article class="skill-card glass-card reveal" data-category="learning">
+            <div class="skill-top">
+              <span class="skill-name">Linux</span>
+              <span class="level-badge level-learning">Learning Level</span>
+            </div>
+            <p class="skill-desc">Practicing CLI navigation, file permissions, process management, and basic shell workflows.</p>
+            <div class="progress-track" aria-label="Linux learning progress">
+              <div class="progress-fill learning-fill" data-width="45"></div>
+            </div>
+            <div class="skill-meta"><span>In Training</span><span>45%</span></div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="learning">
+            <div class="skill-top">
+              <span class="skill-name">Git &amp; GitHub</span>
+              <span class="level-badge level-learning">Learning Level</span>
+            </div>
+            <p class="skill-desc">Learning branching, commits, pull requests, and collaborative repository workflows.</p>
+            <div class="progress-track" aria-label="Git and GitHub learning progress">
+              <div class="progress-fill learning-fill" data-width="45"></div>
+            </div>
+            <div class="skill-meta"><span>In Training</span><span>45%</span></div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="learning">
+            <div class="skill-top">
+              <span class="skill-name">AWS (EC2, EBS, VPC)</span>
+              <span class="level-badge level-learning">Learning Level</span>
+            </div>
+            <p class="skill-desc">Learning cloud compute instances, persistent block volumes, and virtual network isolation.</p>
+            <div class="progress-track" aria-label="AWS learning progress">
+              <div class="progress-fill learning-fill" data-width="40"></div>
+            </div>
+            <div class="skill-meta"><span>In Training</span><span>40%</span></div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="learning">
+            <div class="skill-top">
+              <span class="skill-name">Nginx</span>
+              <span class="level-badge level-learning">Learning Level</span>
+            </div>
+            <p class="skill-desc">Learning static site hosting, virtual hosts, and reverse proxy configuration basics.</p>
+            <div class="progress-track" aria-label="Nginx learning progress">
+              <div class="progress-fill learning-fill" data-width="35"></div>
+            </div>
+            <div class="skill-meta"><span>In Training</span><span>35%</span></div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="learning">
+            <div class="skill-top">
+              <span class="skill-name">Docker &amp; DevOps Concepts</span>
+              <span class="level-badge level-learning">Learning Level</span>
+            </div>
+            <p class="skill-desc">Studying containerization fundamentals, Dockerfiles, CI/CD concepts, and AI-assisted DevOps.</p>
+            <div class="progress-track" aria-label="Docker and DevOps learning progress">
+              <div class="progress-fill learning-fill" data-width="35"></div>
+            </div>
+            <div class="skill-meta"><span>In Training</span><span>35%</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DevOps Tools & Technologies Section -->
+    <section id="devops-tools" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // Toolchain</span>
+          <h2 class="section-title">DevOps Tools &amp; Technologies</h2>
+          <p class="section-subtitle">
+            Core tools and engineering concepts I am actively practicing during my DevOps Engineering with AI training.
+          </p>
+        </div>
+
+        <div class="tools-grid">
+          <article class="tool-card glass-card reveal">
+            <div class="tool-header">
+              <span class="tool-icon" aria-hidden="true">$_</span>
+              <span class="level-badge level-learning">Learning</span>
+            </div>
+            <h3>Linux</h3>
+            <p>Understanding Linux filesystem hierarchy, user/group permissions, package management, systemd services, and shell troubleshooting.</p>
+          </article>
+
+          <article class="tool-card glass-card reveal" data-delay="60">
+            <div class="tool-header">
+              <span class="tool-icon" aria-hidden="true">git</span>
+              <span class="level-badge level-learning">Learning</span>
+            </div>
+            <h3>Git</h3>
+            <p>Tracking code changes, branching strategies, merging, resolving conflicts, and maintaining clean commit histories.</p>
+          </article>
+
+          <article class="tool-card glass-card reveal" data-delay="120">
+            <div class="tool-header">
+              <span class="tool-icon" aria-hidden="true">GH</span>
+              <span class="level-badge level-learning">Learning</span>
+            </div>
+            <h3>GitHub</h3>
+            <p>Remote repository management, pull requests, issue tracking, and exploring automated repository workflows.</p>
+          </article>
+
+          <article class="tool-card glass-card reveal" data-delay="180">
+            <div class="tool-header">
+              <span class="tool-icon" aria-hidden="true">NX</span>
+              <span class="level-badge level-learning">Learning</span>
+            </div>
+            <h3>Nginx</h3>
+            <p>Configuring high-performance web serving, HTTP routing, server blocks, and reverse proxy setups for web apps.</p>
+          </article>
+
+          <article class="tool-card glass-card reveal" data-delay="240">
+            <div class="tool-header">
+              <span class="tool-icon" aria-hidden="true">[ ]</span>
+              <span class="level-badge level-learning">Learning</span>
+            </div>
+            <h3>Docker</h3>
+            <p>Packaging applications into portable containers, writing Dockerfiles, managing images, and isolating runtime environments.</p>
+          </article>
+
+          <article class="tool-card glass-card reveal" data-delay="300">
+            <div class="tool-header">
+              <span class="tool-icon" aria-hidden="true">&infin;</span>
+              <span class="level-badge level-learning">Learning</span>
+            </div>
+            <h3>DevOps &amp; AI Concepts</h3>
+            <p>Learning SDLC automation, CI/CD pipelines, infrastructure reliability, monitoring basics, and AI-assisted DevOps productivity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWS & Cloud Computing Section -->
+    <section id="aws-cloud" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // Cloud Infrastructure</span>
+          <h2 class="section-title">AWS &amp; Cloud Computing</h2>
+          <p class="section-subtitle">
+            Building practical cloud architecture understanding across AWS compute, storage, and networking fundamentals (Learning Level).
+          </p>
+        </div>
+
+        <div class="cloud-layout">
+          <div class="cloud-diagram glass-card reveal">
+            <div class="diagram-header">
+              <span class="card-kicker">Interactive Cloud Lab Explorer</span>
+              <span class="level-badge level-learning">Learning Track</span>
+            </div>
+            <img
+              src="assets/hero-cloud-grid.svg"
+              alt="AWS VPC, EC2, EBS, Nginx, Docker, and GitHub architecture diagram"
+              class="arch-svg"
+              loading="lazy"
+            />
+            <div class="topology-controls" role="group" aria-label="Inspect AWS and deployment concepts">
+              <button type="button" class="topo-btn active" data-service="aws">AWS Core</button>
+              <button type="button" class="topo-btn" data-service="ec2">EC2</button>
+              <button type="button" class="topo-btn" data-service="ebs">EBS</button>
+              <button type="button" class="topo-btn" data-service="vpc">VPC</button>
+            </div>
+            <div class="topology-detail" id="topology-detail" aria-live="polite">
+              <h4>AWS Cloud Fundamentals (Learning Level)</h4>
+              <p>Exploring cloud service models (IaaS/PaaS), IAM security basics, regions, availability zones, and deploying web workloads safely in AWS.</p>
+            </div>
+          </div>
+
+          <div class="aws-cards-col">
+            <article class="aws-card glass-card reveal" data-delay="80">
+              <div class="aws-card-head">
+                <h3>Amazon EC2</h3>
+                <span class="level-badge level-learning">Learning</span>
+              </div>
+              <p>Launching Linux virtual servers, configuring key pairs, security groups, and hosting web services via SSH.</p>
+            </article>
+
+            <article class="aws-card glass-card reveal" data-delay="140">
+              <div class="aws-card-head">
+                <h3>Amazon EBS</h3>
+                <span class="level-badge level-learning">Learning</span>
+              </div>
+              <p>Understanding persistent block storage volumes attached to EC2 instances, snapshots, and volume lifecycle basics.</p>
+            </article>
+
+            <article class="aws-card glass-card reveal" data-delay="200">
+              <div class="aws-card-head">
+                <h3>Amazon VPC</h3>
+                <span class="level-badge level-learning">Learning</span>
+              </div>
+              <p>Learning CIDR blocks, public vs. private subnets, route tables, and Internet Gateways for isolated cloud networking.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currently Learning Section -->
+    <section id="learning" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // Active Training</span>
+          <h2 class="section-title">Currently Learning</h2>
+          <p class="section-subtitle">
+            Structured hands-on upskilling to bridge software development and modern cloud operations.
+          </p>
+        </div>
+
+        <div class="learning-spotlight glass-card reveal">
+          <div class="learning-header">
+            <div>
+              <span class="status-pill inline-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                Ongoing Program
+              </span>
+              <h3>DevOps Engineering with AI</h3>
+              <p class="org-name">Zoople Technologies &mdash; Kochi, Kerala, India</p>
+            </div>
+            <div class="learning-goal">
+              <span class="goal-label">Focus</span>
+              <span class="goal-value">Cloud &bull; Automation &bull; Deployment</span>
+            </div>
+          </div>
+
+          <div class="roadmap-grid">
+            <div class="roadmap-step">
+              <span class="step-num">01</span>
+              <h4>Linux &amp; Version Control</h4>
+              <p>Command-line operations, system administration basics, Git workflows, and GitHub collaboration.</p>
+            </div>
+            <div class="roadmap-step">
+              <span class="step-num">02</span>
+              <h4>AWS Cloud Foundations</h4>
+              <p>Hands-on labs with AWS EC2 compute, EBS storage, VPC networking, and Nginx web hosting.</p>
+            </div>
+            <div class="roadmap-step">
+              <span class="step-num">03</span>
+              <h4>Containers &amp; CI/CD Concepts</h4>
+              <p>Docker containerization fundamentals, repeatable deployments, and automation mindset.</p>
+            </div>
+            <div class="roadmap-step">
+              <span class="step-num">04</span>
+              <h4>AI-Assisted DevOps</h4>
+              <p>Applying AI tools responsibly to accelerate scripting, configuration analysis, and troubleshooting.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Strictly Verified from CV) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 // Work &amp; Academic Builds</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Verified full-stack and web projects built during my academic &amp; internship journey. GitHub repository links are marked as placeholders until repositories are published.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-top">
+              <span class="project-type">Full-Stack Web Platform</span>
+              <span class="placeholder-tag" title="Replace placeholder link with actual GitHub repository URL">GitHub Link Placeholder</span>
+            </div>
+            <h3>iJob – Smart Job Preparation Platform</h3>
+            <p class="project-summary">
+              A web-based platform helping students and job seekers prepare for competitive exams and interviews through mock tests and structured learning modules.
+            </p>
+            <ul class="detail-list">
+              <li>Implemented user authentication, profile management, daily streak tracking, and a dynamic dashboard.</li>
+              <li>Developed mock tests with instant evaluation, scoring, percentage calculation, and answer analysis.</li>
+              <li>Added notifications for quiz results and activity reminders, plus a leaderboard for performance comparison.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>Django</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>MySQL</span>
+            </div>
+            <div class="project-footer">
+              <!-- PLACEHOLDER: Replace href with your actual GitHub repository URL -->
+              <a
+                href="#placeholder-github-ijob"
+                class="btn btn-outline js-placeholder-link"
+                data-placeholder-label="GitHub repository URL for iJob – Smart Job Preparation Platform"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+                <span>GitHub Repo [Add Link]</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal" data-delay="120">
+            <div class="project-top">
+              <span class="project-type">Web Recruitment System</span>
+              <span class="placeholder-tag" title="Replace placeholder link with actual GitHub repository URL">GitHub Link Placeholder</span>
+            </div>
+            <h3>Online Recruitment System</h3>
+            <p class="project-summary">
+              A CV evaluation and job-matching web platform featuring role-based dashboards and automated candidate skill assessment.
+            </p>
+            <ul class="detail-list">
+              <li>Developed responsive front-end interfaces using HTML, CSS, and JavaScript for CV evaluation and job matching.</li>
+              <li>Built a mock test module for candidate skill assessment.</li>
+              <li>Implemented dedicated Admin, Company, and Candidate dashboards backed by Python, Django, and MySQL.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Django</span>
+              <span>MySQL</span>
+              <span>PyCharm</span>
+            </div>
+            <div class="project-footer">
+              <!-- PLACEHOLDER: Replace href with your actual GitHub repository URL -->
+              <a
+                href="#placeholder-github-recruitment"
+                class="btn btn-outline js-placeholder-link"
+                data-placeholder-label="GitHub repository URL for Online Recruitment System"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+                <span>GitHub Repo [Add Link]</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">07 // Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            Postgraduate and undergraduate computer science education building strong systems and software fundamentals.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta">2024 – 2026</div>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p class="org-name">Cochin University of Science and Technology (CUSAT)</p>
+            <p class="text-muted">College of Engineering Thalassery, Kerala</p>
+          </article>
+
+          <article class="timeline-item glass-card reveal" data-delay="120">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-meta">2021 – 2024</div>
+            <h3>Bachelor of Computer Science</h3>
+            <p class="org-name">Pondicherry University</p>
+            <p class="text-muted">Mahatma Gandhi Arts and Science College, Mahe</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section (Strictly No Invented Certifications) -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">08 // Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">
+            Verified credentials will be displayed here as they are earned and provided.
+          </p>
+        </div>
+
+        <!--
+          CERTIFICATIONS PLACEHOLDER:
+          No certifications were provided in the CV, so none are fabricated here.
+          When you earn a certification (e.g., AWS Certified Cloud Practitioner),
+          replace or append an <article class="cert-card glass-card"> inside this section.
+        -->
+        <div class="cert-placeholder glass-card reveal">
+          <div class="cert-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
+          </div>
+          <div class="cert-content">
+            <span class="placeholder-tag">Placeholder &mdash; No Verified Certifications Added Yet</span>
+            <h3>Certifications Coming Soon</h3>
+            <p>
+              Currently focusing on completing the <strong>DevOps Engineering with AI</strong> training program at
+              Zoople Technologies, Kochi. Official certification badges and verification links will be published
+              here once completed and verified.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">09 // Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Open to entry-level DevOps, Cloud Support, and Python/Web opportunities in Kerala and across India.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card reveal">
+            <h3>Direct Contact Details</h3>
+            <p class="text-muted">
+              Reach out via email or phone, or download my CV. Social profile links marked as placeholders can be updated anytime.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:aiswarya2425@gmail.com" class="contact-link">aiswarya2425@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="aiswarya2425@gmail.com" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+917994015896" class="contact-link">+91 7994015896</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-text">Kannur, Kerala, 670672, India</span>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <!-- PLACEHOLDER: Replace href with your actual LinkedIn profile URL -->
+                <a
+                  href="#placeholder-linkedin"
+                  class="contact-link placeholder-link js-placeholder-link"
+                  data-placeholder-label="LinkedIn profile URL"
+                >
+                  [Placeholder: Add LinkedIn Profile URL]
+                </a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <!-- PLACEHOLDER: Replace href with your actual GitHub profile URL -->
+                <a
+                  href="#placeholder-github"
+                  class="contact-link placeholder-link js-placeholder-link"
+                  data-placeholder-label="GitHub profile URL"
+                >
+                  [Placeholder: Add GitHub Profile URL]
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-cv-box">
+              <a
+                href="assets/Aiswarya_P_CV_Placeholder.txt"
+                download="Aiswarya_P_CV_Placeholder.txt"
+                class="btn btn-primary full-width js-cv-download"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Download CV (Placeholder)</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Static-Friendly Mailto Message Form -->
+          <form class="contact-form glass-card reveal" id="contact-form" data-delay="120">
+            <h3>Send a Message</h3>
+            <p class="text-muted form-note">
+              Composes an email directly to <strong>aiswarya2425@gmail.com</strong> using your default mail client.
+            </p>
+
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="e.g., Recruiter / Hiring Manager" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@company.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hello Aiswarya, I'd like to connect regarding..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-secondary full-width">
+              <span>Open Email Draft</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Aiswarya P. Built with semantic HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

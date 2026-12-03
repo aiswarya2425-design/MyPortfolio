@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-labelledby="archTitle archDesc">
+  <title id="archTitle">Cloud and DevOps Learning Topology</title>
+  <desc>Conceptual diagram connecting GitHub, Docker, Nginx, and AWS VPC with EC2 and EBS</desc>
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="340" rx="18" fill="#0b1120" stroke="rgba(148,163,184,0.16)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="rgba(148,163,184,0.06)" stroke-width="1">
+    <line x1="0" y1="68" x2="600" y2="68" />
+    <line x1="0" y1="136" x2="600" y2="136" />
+    <line x1="0" y1="204" x2="600" y2="204" />
+    <line x1="0" y1="272" x2="600" y2="272" />
+    <line x1="120" y1="0" x2="120" y2="340" />
+    <line x1="240" y1="0" x2="240" y2="340" />
+    <line x1="360" y1="0" x2="360" y2="340" />
+    <line x1="480" y1="0" x2="480" y2="340" />
+  </g>
+
+  <!-- VPC Boundary -->
+  <rect x="260" y="38" width="308" height="264" rx="14" fill="rgba(34,211,238,0.04)" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 5" />
+  <text x="278" y="64" font-family="ui-monospace, monospace" font-size="12" fill="#22d3ee">AWS VPC (Virtual Private Cloud)</text>
+
+  <!-- Connection Paths -->
+  <path d="M168 112 L286 112" stroke="url(#lineGrad)" stroke-width="2" fill="none" />
+  <path d="M168 228 L286 228" stroke="url(#lineGrad)" stroke-width="2" fill="none" />
+  <path d="M414 148 L414 190" stroke="#10b981" stroke-width="2" stroke-dasharray="4 4" fill="none" />
+
+  <!-- Left Nodes: Git/GitHub & Docker -->
+  <rect x="34" y="76" width="134" height="72" rx="10" fill="#111a2e" stroke="rgba(99,102,241,0.5)" />
+  <text x="101" y="108" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#f8fafc">Git &amp; GitHub</text>
+  <text x="101" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94a3b8">Version Control</text>
+
+  <rect x="34" y="192" width="134" height="72" rx="10" fill="#111a2e" stroke="rgba(34,211,238,0.5)" />
+  <text x="101" y="224" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#f8fafc">Docker</text>
+  <text x="101" y="244" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94a3b8">Containers</text>
+
+  <!-- Inside VPC: Nginx + EC2 + EBS -->
+  <rect x="288" y="84" width="252" height="64" rx="10" fill="#111a2e" stroke="rgba(16,185,129,0.55)" />
+  <text x="414" y="112" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#f8fafc">Nginx Web Server</text>
+  <text x="414" y="132" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#10b981">Reverse Proxy / HTTP</text>
+
+  <rect x="288" y="190" width="122" height="84" rx="10" fill="#111a2e" stroke="rgba(34,211,238,0.55)" />
+  <text x="349" y="226" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#f8fafc">AWS EC2</text>
+  <text x="349" y="248" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94a3b8">Linux Compute</text>
+
+  <rect x="424" y="190" width="116" height="84" rx="10" fill="#111a2e" stroke="rgba(99,102,241,0.55)" />
+  <text x="482" y="226" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600" fill="#f8fafc">AWS EBS</text>
+  <text x="482" y="248" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94a3b8">Block Storage</text>
+</svg>
